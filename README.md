@@ -1,0 +1,2 @@
+# React Native Starter
+A [project](https://livecodes.io/?x=https://github.com/gisseleclacio05/empire-builder-final/tree/gh-pages/src) created by [gisseleclacio05](https://github.com/gisseleclacio05) on [LiveCodes](https://livecodes.io).
